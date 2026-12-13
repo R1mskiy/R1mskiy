@@ -1,3 +1,5 @@
+<img width="734" height="245" alt="f0f63c630a9d476dce1aa094aad11ed3" src="https://github.com/user-attachments/assets/b9a62662-f792-45e7-ade3-ea7fbf10764b" />
+
 ## Hi there 👋
 
 <!--
